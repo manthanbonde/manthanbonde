@@ -13,21 +13,6 @@
 
 </div>
 
-## ⚡ `whoami`
-
-```cpp
-#include <iostream>
-
-int main() {
-    std::cout << "Name   : Manthan Bonde\n";
-    std::cout << "Role   : B.Tech first-year student\n";
-    std::cout << "College: Mirai School of Technology\n";
-    std::cout << "Stack  : C++, HTML, CSS, JavaScript\n";
-    std::cout << "Status : Learning, building, repeating\n";
-    return 0;
-}
-```
-
 ## 🛠️ Arsenal
 
 <div align="center">
@@ -54,7 +39,6 @@ A student workspace with assignments, a study planner, a focus studio and the Ta
   <br/>
   <img src="https://streak-stats.demolab.com?user=manthanbonde&theme=radical&hide_border=true" alt="Contribution streak" />
   <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=manthanbonde&theme=react-dark&hide_border=true&area=true&color=00f0ff&line=ff00cc&point=ffffff" alt="Activity graph" />
 </div>
 
 ## 🐍 Snake vs. my commits
