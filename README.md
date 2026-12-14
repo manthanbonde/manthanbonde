@@ -24,6 +24,11 @@
 ### 🌌 [DAYORA](https://github.com/manthanbonde/DAYORA-Project): Learn · Plan · Grow
 A student workspace with assignments, a study planner, a focus studio and the Tasky AI tutor.
 
+<a href="https://dayora.manthanbonde6.workers.dev">
+  <img width="49%" src="https://raw.githubusercontent.com/manthanbonde/DAYORA-Project/main/documentation/screenshots/landing-desktop.png" alt="DAYORA landing page" />
+  <img width="49%" src="https://raw.githubusercontent.com/manthanbonde/DAYORA-Project/main/documentation/screenshots/01-dashboard.png" alt="DAYORA dashboard" />
+</a>
+
 [![Live demo](https://img.shields.io/badge/LIVE_DEMO-open-ff00cc?style=for-the-badge)](https://dayora.manthanbonde6.workers.dev)
 
 | Project | Idea | Stage |
