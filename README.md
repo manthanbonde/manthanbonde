@@ -41,7 +41,7 @@ A student workspace with assignments, a study planner, a focus studio and the Ta
   <br/>
 </div>
 
-## 🐍 Snake vs. my commits
+## 🐍 MY COMMITS
 
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/manthanbonde/manthanbonde/output/snake.svg" alt="Snake eating my contribution graph" />
